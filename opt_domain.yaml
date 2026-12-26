@@ -11,3 +11,5 @@ payload:
   - DOMAIN-SUFFIX,api-test.us.ci
   - DOMAIN-SUFFIX,agentrouter.org
   - DOMAIN-SUFFIX,790053500.com
+  - DOMAIN-SUFFIX,meta.com
+  - DOMAIN-SUFFIX,muse.ai
